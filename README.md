@@ -1,4 +1,4 @@
-<img width="1680" height="240" alt="Profile banner - 1" src="https://github.com/user-attachments/assets/e0f0119e-1578-4497-b9e6-839743066b98" />
+<img width="1680" height="240" alt="image" src="https://github.com/user-attachments/assets/ca9d552b-05d5-48af-ba2a-29a43799205e" />
 
 #### Find `josh` and find `cubed`:
 ```
